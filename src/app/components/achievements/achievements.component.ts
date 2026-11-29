@@ -32,7 +32,7 @@ export class AchievementsComponent implements AfterViewInit, OnDestroy {
     { value: 10, suffix: '+', label: 'Technologies',          sublabel: 'Full stack mastery',               icon: 'fa-solid fa-code',              color: '#34d399', colorDim: 'rgba(52,211,153,0.12)',  displayValue: 0 },
     { value: 4,  suffix: '',  label: 'Business Domains',      sublabel: 'Healthcare, Fleet, Service, Doc',  icon: 'fa-solid fa-briefcase',         color: '#fbbf24', colorDim: 'rgba(251,191,36,0.12)',  displayValue: 0 },
     { value: 5,  suffix: '',  label: 'AI Tools Mastered',     sublabel: 'ChatGPT, Copilot, Claude & more',  icon: 'fa-solid fa-robot',             color: '#06b6d4', colorDim: 'rgba(6,182,212,0.12)',   displayValue: 0 },
-    { value: 1,  suffix: '+', label: 'Year at Milesoft',      sublabel: 'June 2024 – Present',              icon: 'fa-solid fa-building',          color: '#f472b6', colorDim: 'rgba(244,114,182,0.12)', displayValue: 0 }
+    { value: 2,  suffix: '+', label: 'Year at Milesoft',      sublabel: 'June 2024 – Present',              icon: 'fa-solid fa-building',          color: '#f472b6', colorDim: 'rgba(244,114,182,0.12)', displayValue: 0 }
   ];
 
   ngAfterViewInit() {
